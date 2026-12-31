@@ -1,4 +1,4 @@
-# IQ RX Bridge — Beta Releases
+# IQ RX Bridge
 
 > **Formerly known as `malachite-rx-bridge`.** Renamed to reflect the
 > broader scope: this app feeds QMAP from any radio whose IQ baseband
@@ -24,23 +24,19 @@ Author: **Andreas Junge, N6NU** &lt;<n6nu@arrl.net>&gt;.
 
 ---
 
-## Current build
+## Current release: v3.1.8
 
-V3 is close to release, and the current build is well ahead of the published
-release below:
+Download: **[iq-rx-bridge-3.1.8-setup.exe](https://github.com/n6nu/iq-rx-bridge/releases/download/v3.1.8/iq-rx-bridge-3.1.8-setup.exe)**
+([release notes and source](https://github.com/n6nu/iq-rx-bridge/releases/tag/v3.1.8))
 
-**[iq-rx-bridge-3.1.8-setup.exe](https://bridges.n6nu.org/beta/iq-rx-bridge-3.1.8-setup.exe)**
-
-Prefer it: the v2.1.x installers were packaged without the Microsoft Visual
-C++ runtime, so on a clean Windows machine they start and close again
-immediately. This build carries the runtime with it. It also fixes a trap on
-a fresh install, where opening Settings and clicking OK raised the Linrad
-output by 20 dB on its own, and adds the LO offset and narrow-stream work
-plus the 13 cm band rows.
+This is the first official release of the V3 series. Please don't use v2.1.1
+or older any more: those installers were packaged without the Microsoft
+Visual C++ runtime, so on a clean Windows machine they start and close again
+immediately. v3.1.8 includes the runtime.
 
 ---
 
-## Latest release -- v2.1.1
+## Older release — v2.1.1
 
 Download: **[iq-rx-bridge-2.1.1-setup.exe](https://github.com/n6nu/iq-rx-bridge/releases/download/v2.1.1/iq-rx-bridge-2.1.1-setup.exe)**
 (always the newest: [Releases page](https://github.com/n6nu/iq-rx-bridge/releases/latest);
